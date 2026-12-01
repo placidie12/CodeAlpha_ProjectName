@@ -36,6 +36,11 @@ button {
     font: inherit;
 }
 
+:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 4px;
+}
+
 
 
 .header {

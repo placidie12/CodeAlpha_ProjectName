@@ -21,7 +21,7 @@
     <header class="header">
         <a href="#home" class="logo">VISUAL<span> MOMENTS.</span></a>
 
-        <nav>
+        <nav aria-label="Main navigation">
             <a href="#home">Home</a>
             <a href="#about">About</a>
             <a href="#gallery">Portfolio</a>
@@ -52,7 +52,7 @@
         </div>
 
         <div class="hero-bottom">
-            <span>CREATIVE PHOTOGRAPHY PORTFOLIO</span>
+            <span>CREATIVE PHOTOGRAPHY</span>
             <span>SCROLL TO DISCOVER ↓</span>
         </div>
     </section>
@@ -64,63 +64,72 @@
 
             <div class="section-heading">
                 <div>
-                    <p class="eyebrow">SELECTED WORKS — 2026</p>
+                    <p class="eyebrow">Selected Works in our Arts Gallery</p>
                     <h2>Stories in <span>every frame.</span></h2>
                 </div>
 
                 <p class="gallery-intro">
                     Explore our collection of photographs and
-                    visual experiences.
+                    visual experiences and feelings we discover
+                     for ourselves when taking photos.
                 </p>
             </div>
 
            
+            <div class="filters" role="group" aria-label="Filter gallery">
+                <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">Everything</button>
+                <button class="filter-btn" type="button" data-filter="nature" aria-pressed="false">Outdoors</button>
+                <button class="filter-btn" type="button" data-filter="architecture" aria-pressed="false">City &amp; Design</button>
+                <button class="filter-btn" type="button" data-filter="travel" aria-pressed="false">Getaways</button>
+                <button class="filter-btn" type="button" data-filter="lifestyle" aria-pressed="false">Little Joys</button>
+            </div>
+
             <div class="gallery-grid">
 
-                <article class="gallery-card" data-category="nature">
-                    <img src="images/1.jpg" alt="Beautiful green forest">
+                <article class="gallery-card" data-category="nature" tabindex="0" role="button" aria-label="Open Into the Forest">
+                    <img src="images/1.jpg" alt="Sunlit autumn leaves along a forest road">
                     <div class="image-overlay">
                         <span>01 / NATURE</span>
                         <h3>Into the Forest</h3>
                     </div>
                 </article>
 
-                <article class="gallery-card video-card" data-category="architecture">
+                <article class="gallery-card video-card" data-category="travel" tabindex="0" role="button" aria-label="Open Balloon Journey video">
                     <video muted loop autoplay playsinline preload="metadata">
                         <source src="images/2.mp4" type="video/mp4">
                     </video>
                     <div class="image-overlay">
-                        <span>02 / ARCHITECTURE</span>
-                        <h3>Modern Lines</h3>
+                        <span>02 / TRAVEL</span>
+                        <h3>Balloon Journey</h3>
                     </div>
                     <span class="video-label">▶ VIDEO</span>
                 </article>
 
-                <article class="gallery-card" data-category="nature">
-                    <img src="images/3.jpg" alt="Mountain landscape">
+                <article class="gallery-card" data-category="nature" tabindex="0" role="button" aria-label="Open Autumn Canopy">
+                    <img src="images/3.jpg" alt="Autumn branches framing a cloudy sky">
                     <div class="image-overlay">
                         <span>03 / NATURE</span>
-                        <h3>Mountain Escape</h3>
+                        <h3>Autumn Canopy</h3>
                     </div>
                 </article>
 
-                <article class="gallery-card" data-category="people">
-                    <img src="images/4.jpg" alt="Portrait photography">
+                <article class="gallery-card" data-category="travel" tabindex="0" role="button" aria-label="Open Lantern-lit Street Life">
+                    <img src="images/4.jpg" alt="Lanterns hanging above a traditional Japanese shopping street">
                     <div class="image-overlay">
-                        <span>04 / PEOPLE</span>
-                        <h3>Human Stories</h3>
+                        <span>04 / TRAVEL</span>
+                        <h3>Lantern-lit Street Life</h3>
                     </div>
                 </article>
 
-                <article class="gallery-card" data-category="nature">
-                    <img src="images/5.jpg" alt="Sunrise over a landscape">
+                <article class="gallery-card" data-category="nature" tabindex="0" role="button" aria-label="Open Golden Sunrise">
+                    <img src="images/5.jpg" alt="Misty mountain peak at sunset">
                     <div class="image-overlay">
                         <span>05 / NATURE</span>
                         <h3>Golden Sunrise</h3>
                     </div>
                 </article>
 
-                <article class="gallery-card video-card" data-category="travel">
+                <article class="gallery-card video-card" data-category="travel" tabindex="0" role="button" aria-label="Open Peaceful Waters video">
                     <video muted loop autoplay playsinline preload="metadata">
                         <source src="images/6.mp4" type="video/mp4">
                     </video>
@@ -131,15 +140,15 @@
                     <span class="video-label">▶ VIDEO</span>
                 </article>
 
-                <article class="gallery-card" data-category="travel">
-                    <img src="images/7.jpg" alt="Tropical beach">
+                <article class="gallery-card" data-category="lifestyle" tabindex="0" role="button" aria-label="Open Coffee Break">
+                    <img src="images/7.jpg" alt="Latte in a white cup on a patterned table">
                     <div class="image-overlay">
-                        <span>07 / TRAVEL</span>
-                        <h3>Coastal Dreams</h3>
+                        <span>07 / LIFESTYLE</span>
+                        <h3>Coffee Break</h3>
                     </div>
                 </article>
 
-                <article class="gallery-card video-card" data-category="architecture">
+                <article class="gallery-card video-card" data-category="architecture" tabindex="0" role="button" aria-label="Open City Lights video">
                     <video muted loop autoplay playsinline preload="metadata">
                         <source src="images/8.mp4" type="video/mp4">
                     </video>
@@ -150,51 +159,51 @@
                     <span class="video-label">▶ VIDEO</span>
                 </article>
 
-                <article class="gallery-card" data-category="nature">
-                    <img src="images/9.jpg" alt="Colorful flowers">
+                <article class="gallery-card" data-category="architecture" tabindex="0" role="button" aria-label="Open Urban Geometry">
+                    <img src="images/9.jpg" alt="Berlin TV tower viewed through concrete beams">
                     <div class="image-overlay">
-                        <span>09 / NATURE</span>
-                        <h3>Floral Beauty</h3>
+                        <span>09 / ARCHITECTURE</span>
+                        <h3>Urban Geometry</h3>
                     </div>
                 </article>
 
-                <article class="gallery-card" data-category="nature">
-                    <img src="images/10.jpg" alt="Beautiful waterfall">
+                <article class="gallery-card" data-category="travel" tabindex="0" role="button" aria-label="Open Coastal Journey">
+                    <img src="images/10.jpg" alt="Sailboat on a turquoise sea beside rocky shore">
                     <div class="image-overlay">
-                        <span>10 / NATURE</span>
-                        <h3>Waterfall Wonders</h3>
+                        <span>10 / TRAVEL</span>
+                        <h3>Coastal Journey</h3>
                     </div>
                 </article>
 
-                <article class="gallery-card" data-category="nature">
-                    <img src="images/11.jpg" alt="Green tropical forest">
+                <article class="gallery-card" data-category="travel" tabindex="0" role="button" aria-label="Open Lantern-lit Kyoto">
+                    <img src="images/11.jpg" alt="Lantern-lit street in a historic Japanese district">
                     <div class="image-overlay">
-                        <span>11 / NATURE</span>
-                        <h3>Into the Wild</h3>
+                        <span>11 / TRAVEL</span>
+                        <h3>Lantern-lit Kyoto</h3>
                     </div>
                 </article>
 
-                <article class="gallery-card" data-category="nature">
-                    <img src="images/12.jpg" alt="Sunset over mountains">
+                <article class="gallery-card" data-category="nature" tabindex="0" role="button" aria-label="Open Salt Flat Vista">
+                    <img src="images/12.jpg" alt="View of a desert lake framed by a dark rock opening">
                     <div class="image-overlay">
                         <span>12 / NATURE</span>
-                        <h3>Endless Horizons</h3>
+                        <h3>Salt Flat Vista</h3>
                     </div>
                 </article>
 
-                <article class="gallery-card" data-category="travel">
-                    <img src="images/13.jpg" alt="Beautiful wildlife">
+                <article class="gallery-card" data-category="nature" tabindex="0" role="button" aria-label="Open Tropical Canopy">
+                    <img src="images/13.jpg" alt="Tall palm tree beneath a clear blue sky">
                     <div class="image-overlay">
-                        <span>13 / TRAVEL</span>
-                        <h3>Wild Encounters</h3>
+                        <span>13 / NATURE</span>
+                        <h3>Tropical Canopy</h3>
                     </div>
                 </article>
 
-                <article class="gallery-card" data-category="travel">
-                    <img src="images/14.jpg" alt="Ocean landscape">
+                <article class="gallery-card" data-category="nature" tabindex="0" role="button" aria-label="Open Alpine Reflections">
+                    <img src="images/14.jpg" alt="Mountain lake surrounded by forest and snow-covered peaks">
                     <div class="image-overlay">
-                        <span>14 / TRAVEL</span>
-                        <h3>Ocean Memories</h3>
+                        <span>14 / NATURE</span>
+                        <h3>Alpine Reflections</h3>
                     </div>
                 </article>
 
@@ -223,7 +232,7 @@
 
    
     <footer class="footer">
-        <a href="#home" class="logo">VISUAL<span> MOMENTS.</span></a>
+        <a href="#home" class="logo">Image<span> Gallery</span></a>
 
         <p>Capturing beauty, one frame at a time.</p>
 
@@ -231,7 +240,7 @@
     </footer>
 
    
-    <dialog class="lightbox" id="lightbox">
+    <dialog class="lightbox" id="lightbox" aria-labelledby="imageCaption">
 
         <button class="close-btn" id="closeBtn" aria-label="Close">
             &times;

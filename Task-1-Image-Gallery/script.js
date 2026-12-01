@@ -39,9 +39,11 @@ filterButtons.forEach(button => {
         
         filterButtons.forEach(btn => {
             btn.classList.remove("active");
+            btn.setAttribute("aria-pressed", "false");
         });
 
         button.classList.add("active");
+        button.setAttribute("aria-pressed", "true");
 
         
         galleryCards.forEach(card => {
@@ -78,7 +80,6 @@ function showMedia() {
     
     lightboxVideo.pause();
     lightboxVideo.removeAttribute("src");
-    lightboxVideo.querySelector("source")?.removeAttribute("src");
     lightboxVideo.load();
 
     
@@ -99,7 +100,7 @@ function showMedia() {
 
         const source = media.querySelector("source");
 
-        lightboxVideo.src = source.src;
+        lightboxVideo.src = source?.src || media.src;
         lightboxVideo.classList.add("show");
 
         lightboxVideo.load();
@@ -147,6 +148,13 @@ galleryCards.forEach(card => {
 
     });
 
+    card.addEventListener("keydown", event => {
+        if (event.key === "Enter" || event.key === " ") {
+            event.preventDefault();
+            card.click();
+        }
+    });
+
 });
 
 
@@ -187,6 +195,9 @@ closeBtn.addEventListener("click", () => {
 lightbox.addEventListener("close", () => {
 
     lightboxVideo.pause();
+    lightboxVideo.removeAttribute("src");
+    lightboxVideo.load();
+    lightboxImage.removeAttribute("src");
 
 });
 
