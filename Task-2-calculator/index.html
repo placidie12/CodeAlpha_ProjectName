@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#ffffff">
+    <title>Modern Simple Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="card">
+        <main class="calculator" aria-label="Calculator">
+            <header class="toolbar">
+                <button class="icon-button" type="button" aria-label="Open menu">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+                </button>
+                <h1>Modern Simple Calculator</h1>
+                <button class="icon-button mode-button" type="button" aria-label="Calculator mode">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h11v11H4zM15 9h5v11h-5M9 15l4 4"/></svg>
+                </button>
+                <button class="icon-button history-button" type="button" aria-label="History">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 2.64-6.36L3 8M3 3v5h5m4-1v5l3 2"/></svg>
+                </button>
+            </header>
+
+            <section class="display" aria-label="Calculator display">
+                <div class="expression" id="history" aria-live="polite"></div>
+                <output id="display" aria-live="polite">0</output>
+            </section>
+
+            <section class="memory-row" aria-label="Memory">
+                <button type="button" data-action="memory-clear" disabled>MC</button>
+                <button type="button" data-action="memory-recall" disabled>MR</button>
+                <button type="button" data-action="memory-add">M+</button>
+                <button type="button" data-action="memory-subtract">M−</button>
+                <button type="button" data-action="memory-store">MS</button>
+                <button type="button" data-action="memory-list" aria-label="Memory options">M⌄</button>
+            </section>
+
+            <section class="keypad" aria-label="Calculator keypad">
+                <button class="function" type="button" data-action="percent">%</button>
+                <button class="function" type="button" data-action="clear-entry">CE</button>
+                <button class="function" type="button" data-action="clear">C</button>
+                <button class="function" type="button" data-action="backspace" aria-label="Backspace">⌫</button>
+
+                <button class="function" type="button" data-action="reciprocal">¹/x</button>
+                <button class="function" type="button" data-action="square">x²</button>
+                <button class="function" type="button" data-action="sqrt">²√x</button>
+                <button class="operator" type="button" data-operator="/">÷</button>
+
+                <button type="button" data-number="7">7</button>
+                <button type="button" data-number="8">8</button>
+                <button type="button" data-number="9">9</button>
+                <button class="operator" type="button" data-operator="*">×</button>
+
+                <button type="button" data-number="4">4</button>
+                <button type="button" data-number="5">5</button>
+                <button type="button" data-number="6">6</button>
+                <button class="operator" type="button" data-operator="-">−</button>
+
+                <button type="button" data-number="1">1</button>
+                <button type="button" data-number="2">2</button>
+                <button type="button" data-number="3">3</button>
+                <button class="operator" type="button" data-operator="+">+</button>
+
+                <button class="function" type="button" data-action="sign">+/−</button>
+                <button type="button" data-number="0">0</button>
+                <button type="button" data-action="decimal">.</button>
+                <button class="equal" type="button" data-action="calculate">=</button>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
