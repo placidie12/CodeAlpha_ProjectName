@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0d0f10">
+    <meta name="description" content="A portfolio showcasing frontend projects, skills, and ways to get in touch.">
+    <title>Portfolio | Frontend Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="site-frame">
+        <header class="site-header">
+            <a class="brand" href="index.html" aria-label="Portfolio home">
+                <span class="brand-mark">&lt;/&gt;</span>
+                <span>MP</span>
+            </a>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+                <span class="sr-only">Toggle navigation</span>
+                <span></span><span></span>
+            </button>
+            <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+                <a href="about.html">About</a>
+                <a href="services.html">Services</a>
+                <a href="projects.html">Projects</a>
+                <a href="resume.html">Resume</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <a class="button button-small button-outline header-cta" href="contact.html">Let’s talk <span aria-hidden="true">↗</span></a>
+        </header>
+
+        <main id="main">
+            <section class="hero section-wrap" id="home">
+                <div class="hero-copy" data-reveal>
+                    <p class="eyebrow"><span class="status-dot"></span> Building and learning every day</p>
+                    <p class="intro-line">Hello, I’m</p>
+                    <h1><span class="name-placeholder">Mwizerwa Placidie</span><br><span class="accent-text">Frontend Developer</span></h1>
+                    <p class="hero-description">
+                        I turn ideas into polished, accessible web experiences with thoughtful design and clean code.
+                    </p>
+                    <div class="hero-actions">
+                        <a class="button button-primary" href="projects.html">Explore my work <span aria-hidden="true">↘</span></a>
+                        <a class="button button-outline" href="resume.html">View résumé</a>
+                    </div>
+                    <div class="social-links" aria-label="Social links">
+                        <a href="https://github.com/placidie12" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+                        <a href="contact.html">Get in touch <span aria-hidden="true">↗</span></a>
+                    </div>
+                </div>
+                <div class="hero-portrait" data-reveal>
+                    <img src="Images/plc1-cutout.png" alt="Portrait of the portfolio owner" width="960" height="1500" fetchpriority="high">
+                </div>
+                <div class="hero-stats" data-reveal>
+                    <div><strong>02</strong><span>Featured projects</span></div>
+                    <div><strong>03</strong><span>Core technologies</span></div>
+                    <div><strong>∞</strong><span>Always learning</span></div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <a class="brand" href="index.html"><span class="brand-mark">&lt;/&gt;</span><span>PORTFOLIO</span></a>
+            <p>Designed &amp; built with care <span aria-hidden="true">♥</span></p>
+            <a href="#main" class="back-to-top">Back to top ↑</a>
+        </footer>
+    </div>
+</body>
+</html>
