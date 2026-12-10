@@ -9,11 +9,11 @@
     <link rel="stylesheet" href="style.css">
     <script src="script.js" defer></script>
 </head>
-<body>
+<body class="resume-page">
     <a class="skip-link" href="#main">Skip to content</a>
     <div class="site-frame">
         <header class="site-header">
-            <a class="brand" href="index.html" aria-label="Portfolio home"><span class="brand-mark">&lt;/&gt;</span><span>PORTFOLIO</span></a>
+            <a class="brand" href="index.html" aria-label="Portfolio home"><span class="brand-mark nav-monogram" aria-hidden="true">MP</span></a>
             <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span class="sr-only">Toggle navigation</span><span></span><span></span><span></span></button>
             <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
                 <a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="projects.html">Projects</a><a href="resume.html" aria-current="page">Resume</a><a href="contact.html">Contact</a>
@@ -21,22 +21,83 @@
             <a class="button button-small button-outline header-cta" href="contact.html">Let’s talk <span aria-hidden="true">↗</span></a>
         </header>
         <main id="main">
-            <section class="content-section resume-section section-wrap" id="resume">
-                <div class="resume-intro" data-reveal>
-                    <p class="eyebrow">04 / Résumé</p>
-                    <h1>Learning by <span class="accent-text">building.</span></h1>
-                    <p>My current experience is grounded in practical projects, steady learning, and a love for the craft of the web.</p>
-                    <a class="button button-outline" href="contact.html">Ask me about my experience <span aria-hidden="true">↗</span></a>
+            <section class="resume-hero section-wrap" id="resume">
+                <div class="resume-heading" data-reveal>
+                   
+                    <h1>Building skills through <span class="accent-text">real projects.</span></h1>
                 </div>
-                <div class="resume-list" data-reveal>
-                    <article class="resume-item"><span class="resume-period">PROJECT WORK</span><div><h2>Interactive web experiences</h2><p>Designed and built responsive gallery and calculator applications using HTML, CSS, and JavaScript.</p></div></article>
-                    <article class="resume-item"><span class="resume-period">CORE SKILLS</span><div><h2>Frontend foundations</h2><p>Semantic HTML · Responsive CSS · JavaScript · Accessibility · Git and GitHub</p></div></article>
+                <div class="resume-actions" data-reveal>
+                    <a class="button button-primary" href="projects.html">See my work</a>
+                    <div class="resume-upload">
+                        <input id="resume-file" type="file" accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document" hidden>
+                        <label class="button button-outline resume-browse" for="resume-file">Browse resume <span aria-hidden="true">↗</span></label>
+                        <p class="resume-file-status" data-resume-status>No file selected</p>
+                        <a class="resume-file-open" data-resume-open href="#" target="_blank" rel="noopener" hidden>Open selected file</a>
+                    </div>
+                </div>
+            </section>
+
+            <section class="resume-layout section-wrap" aria-label="Resume details">
+                <aside class="resume-profile" data-reveal>
+                    <div class="resume-profile-image">
+                        <img src="Images/plc1.jpeg" alt="Mwizerwa Placidie" loading="lazy">
+                    </div>
+                    <p class="resume-name">Mwizerwa Placidie</p>
+                    <p class="resume-role">IT Specialist &amp; Web Developer</p>
+                    <p class="resume-summary">Curious, detail-focused, and motivated by practical problem-solving across technology support and frontend development.</p>
+                    <a class="text-link" href="contact.html">Get in touch <span aria-hidden="true">→</span></a>
+                </aside>
+
+                <div class="resume-content">
+                    <section class="resume-block" data-reveal>
+                        <div class="resume-block-heading"><p>01</p><h2>Experience</h2></div>
+                        <div class="resume-timeline">
+                            <article class="resume-entry">
+                                <div class="resume-entry-meta"><span>Project work</span><strong>2026</strong></div>
+                                <div>
+                                    <h3>Frontend Developer</h3>
+                                    <p>Designed and developed responsive, interactive web experiences using semantic HTML, modern CSS, and JavaScript.</p>
+                                    <ul>
+                                        <li>Built a multimedia photography gallery with filtering and lightbox interactions.</li>
+                                        <li>Created a functional calculator with memory and scientific controls.</li>
+                                        <li>Developed a complete multi-page personal portfolio.</li>
+                                    </ul>
+                                </div>
+                            </article>
+                            <article class="resume-entry">
+                                <div class="resume-entry-meta"><span>Applied learning</span><strong>Ongoing</strong></div>
+                                <div>
+                                    <h3>IT Support &amp; Technology Foundations</h3>
+                                    <p>Practice troubleshooting hardware, software, connectivity, and user support challenges while building clear communication skills.</p>
+                                </div>
+                            </article>
+                        </div>
+                    </section>
+
+                    <section class="resume-block" data-reveal>
+                        <div class="resume-block-heading"><p>02</p><h2>Core skills</h2></div>
+                        <div class="skill-grid">
+                            <article><span></span><h3>Web Development</h3><p>HTML5, CSS3, JavaScript</p></article>
+                            <article><span></span><h3>Responsive Design</h3><p>Mobile-first layouts, Flexbox, Grid</p></article>
+                            <article><span></span><h3>IT Support</h3><p>Troubleshooting, device setup, connectivity</p></article>
+                            <article><span></span><h3>Professional Tools</h3><p>Git, GitHub, VS Code, browser tools</p></article>
+                        </div>
+                    </section>
+
+                    <section class="resume-block" data-reveal>
+                        <div class="resume-block-heading"><p>03</p><h2>Capabilities</h2></div>
+                        <div class="capability-list">
+                            <div><span>Design</span><p>Visual hierarchy, accessible interfaces, consistent layouts</p></div>
+                            <div><span>Development</span><p>Reusable components, responsive behavior, clean interactions</p></div>
+                            <div><span>Communication</span><p>Clear explanations, user-focused support, collaborative working</p></div>
+                        </div>
+                    </section>
                 </div>
             </section>
         </main>
         <footer class="site-footer">
-            <a class="brand" href="index.html"><span class="brand-mark">&lt;/&gt;</span><span>PORTFOLIO</span></a>
-            <p>Designed &amp; built with care <span aria-hidden="true">♥</span></p>
+            <a class="brand" href="index.html"><span class="brand-mark"></span><span>PORTFOLIO</span></a>
+            <p>Designed &amp; built with care <span aria-hidden="true"></span></p>
             <a href="#main" class="back-to-top">Back to top ↑</a>
         </footer>
     </div>
